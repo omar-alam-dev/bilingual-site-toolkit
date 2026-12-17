@@ -1,7 +1,8 @@
 # bilingual-site-toolkit
 
 Notes and patterns for building a page that reads the same in English and
-Arabic, taken out of eight sites that are live and switching.
+Arabic, taken out of the seven live concept sites on the portfolio, all of
+which switch between the two languages.
 
 This is not a framework and there is nothing to install. It is the set of
 things that went wrong often enough to be worth writing down.
@@ -172,6 +173,6 @@ any intervention.
 
 ## Where this came from
 
-Eight live sites, all independent concepts built from real Lebanese
+Seven live sites, all independent concepts built from real Lebanese
 businesses' public material, none of them commissioned. The patterns are
 real; the client relationships are not claimed.
