@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# build output
+dist/
+stage/
+
+# never commit a deploy credential or a wrangler state folder
+.wrangler/
+.env
+*.local
